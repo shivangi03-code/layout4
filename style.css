@@ -1,0 +1,30 @@
+.layout4 {
+  display: grid;
+  grid-template-areas:
+    "logo nav"
+    "sidebar content"
+    "footer footer";
+  grid-template-columns: 150px 1fr;
+  grid-template-rows: 60px 1fr 60px;
+  gap: 10px;
+  height: 100vh;
+  text-align: center;
+  font-size: large;
+  font-weight: 400;
+}
+
+.nav     { 
+    grid-area: nav; background: #ccc; 
+}
+.logo    {
+     grid-area: logo; background: #aaa; 
+}
+.sidebar {
+     grid-area: sidebar; background: #bbb; 
+}
+.content { 
+    grid-area: content; background: #eee; 
+}
+.footer  { 
+    grid-area: footer; background: #999; 
+}
